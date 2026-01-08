@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoidAndromeda.API", "VoidAndromeda.API\VoidAndromeda.API.csproj", "{5EB8366A-EB5A-4322-8355-0A78120F6AC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoidAndromeda.Core", "VoidAndromeda.Core\VoidAndromeda.Core.csproj", "{97872600-BECD-4C79-BA60-82EA0056801E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoidAndromeda.DAL", "VoidAndromeda.DAL\VoidAndromeda.DAL.csproj", "{6DC706AF-D484-454B-8CFF-801F0CDB038F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5EB8366A-EB5A-4322-8355-0A78120F6AC7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EB8366A-EB5A-4322-8355-0A78120F6AC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EB8366A-EB5A-4322-8355-0A78120F6AC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EB8366A-EB5A-4322-8355-0A78120F6AC7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97872600-BECD-4C79-BA60-82EA0056801E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97872600-BECD-4C79-BA60-82EA0056801E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97872600-BECD-4C79-BA60-82EA0056801E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97872600-BECD-4C79-BA60-82EA0056801E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6DC706AF-D484-454B-8CFF-801F0CDB038F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6DC706AF-D484-454B-8CFF-801F0CDB038F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6DC706AF-D484-454B-8CFF-801F0CDB038F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6DC706AF-D484-454B-8CFF-801F0CDB038F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
